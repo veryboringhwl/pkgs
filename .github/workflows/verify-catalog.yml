@@ -1,0 +1,13 @@
+name: Verify catalog
+
+on:
+  pull_request:
+    paths:
+      - vault.json
+
+jobs:
+  verify:
+    uses: veryboringhwl/actions/.github/workflows/verify.yml@main
+    permissions:
+      contents: read
+      attestations: read
